@@ -1,9 +1,9 @@
 import requests
 import base64
 import time
-import os
+import streamlit as st
 
-VIRUSTOTAL_API_KEY = os.getenv("VIRUSTOTAL_API_KEY")
+VIRUSTOTAL_API_KEY = st.secrets["VIRUSTOTAL_API_KEY"]
 
 def check_url(url):
     headers = {
